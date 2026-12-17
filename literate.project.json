@@ -45,7 +45,7 @@
     "framework_distribution_identity": {
       "schema": "urn:literate-ai:schema:v1:content-identity",
       "algorithm": "sha256",
-      "digest": "f9ae1b8a4ce07c73f2ded62b73117f681fa12cfdf95c40cc66f3b727ebda6c2b"
+      "digest": "f7d67c228a392affeba9b7799ec77f2cc15a9bd1e8a835d5380c10e5639cd087"
     },
     "policy_identity": {
       "schema": "urn:literate-ai:schema:v1:content-identity",
@@ -83,7 +83,7 @@
     "runner_identity": {
       "schema": "urn:literate-ai:schema:v1:content-identity",
       "algorithm": "sha256",
-      "digest": "bce6051915b832bddee47be0b93483e4af9dc9597314aa6fd18a1e5d7ab2e6ac"
+      "digest": "8e4cae7041ca7fb3422d88533eeb0181d1bff1cd4f7fab5058cfaaca3d79317e"
     },
     "required_evidence_kinds": [
       "acceptance-result",
