@@ -5,7 +5,7 @@
     {
       "schema": "urn:literate-ai:schema:v1:repository-parent-reference",
       "repository_url": "https://github.com/jordanhubbard/literate-ai",
-      "requested_revision": "b26dd359b32f6138a1b199b79ffbbf8c935b48db"
+      "requested_revision": "d22d14b692f59e6487819b63ee1454a8b7824db6"
     }
   ]
 }
