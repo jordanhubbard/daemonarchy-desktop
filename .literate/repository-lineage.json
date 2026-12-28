@@ -7,7 +7,7 @@
       {
         "schema": "urn:literate-ai:schema:v1:repository-parent-reference",
         "repository_url": "https://github.com/jordanhubbard/literate-ai",
-        "requested_revision": "b26dd359b32f6138a1b199b79ffbbf8c935b48db"
+        "requested_revision": "d22d14b692f59e6487819b63ee1454a8b7824db6"
       }
     ]
   },
@@ -18,11 +18,11 @@
       "project_identity": {
         "schema": "urn:literate-ai:schema:v1:content-identity",
         "algorithm": "sha256",
-        "digest": "aa6d7f807ca5596dd17c316b7e9a4ce1b52d430d91f5ab3d61e86760960ed0e5"
+        "digest": "7a58c95aa3d5c773969442e581e5ad36133846de56d2ef533e89995909994794"
       },
       "repository_url": "https://github.com/jordanhubbard/literate-ai",
-      "requested_revision": "b26dd359b32f6138a1b199b79ffbbf8c935b48db",
-      "resolved_revision": "b26dd359b32f6138a1b199b79ffbbf8c935b48db",
+      "requested_revision": "d22d14b692f59e6487819b63ee1454a8b7824db6",
+      "resolved_revision": "d22d14b692f59e6487819b63ee1454a8b7824db6",
       "parent_selection": {
         "schema": "urn:literate-ai:schema:v1:repository-parent-selection",
         "mode": "root",
@@ -35,7 +35,7 @@
     {
       "schema": "urn:literate-ai:schema:v1:content-identity",
       "algorithm": "sha256",
-      "digest": "0a4914c8d188b69bd5711aa0f2918dfe27c705f71cb1728b7be65564b481b584"
+      "digest": "99aab8eefa0a2b7e0fdd287bceb01467984761c9490550b80c1bb04ad812f0d3"
     }
   ]
 }
